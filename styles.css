@@ -1,0 +1,29 @@
+:root{--bg:#f7f8fb;--card:#ffffff;--muted:#6b7280;--accent:#2563eb}
+*{box-sizing:border-box}
+body{font-family:Inter,system-ui,Segoe UI,Roboto,Arial;line-height:1.4;margin:0;background:var(--bg);color:#111}
+.container{max-width:1000px;margin:0 auto;padding:20px}
+.center{display:flex;flex-direction:column;align-items:center;justify-content:center;height:80vh}
+.topbar{background:#fff;box-shadow:0 2px 6px rgba(8,8,14,.06);}
+.topbar .container{display:flex;align-items:center;justify-content:space-between}
+.logo{font-weight:700;text-decoration:none;color:var(--accent)}
+h1,h2{margin:0 0 12px}
+.muted{color:var(--muted);margin-bottom:18px}
+.btn{display:inline-block;padding:10px 14px;border-radius:8px;background:var(--accent);color:#fff;text-decoration:none;border:none;cursor:pointer}
+.btn.ghost{background:transparent;color:var(--accent);border:1px solid rgba(37,99,235,.12)}
+.btn.small{padding:6px 10px;font-size:.9rem}
+.panel{background:var(--card);padding:18px;border-radius:12px;box-shadow:0 8px 20px rgba(15,23,42,.06);}
+.admin-grid{display:grid;grid-template-columns:330px 1fr;gap:20px;padding-top:28px}
+.form-panel label{display:block;margin-bottom:12px}
+.form-panel input, .form-panel select{width:100%;padding:10px;border-radius:8px;border:1px solid #e6e9ef;margin-top:6px}
+.form-row{display:flex;gap:10px;margin-top:6px}
+.controls{display:flex;gap:12px;align-items:center;margin-top:12px}
+.grid-panel .books-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:16px;margin-top:12px}
+.book-card{background:linear-gradient(180deg,#fff,#fbfdff);border-radius:12px;padding:12px;box-shadow:0 8px 18px rgba(16,24,40,.06);display:flex;flex-direction:column;align-items:center;text-align:center}
+.book-card img{width:100px;height:140px;object-fit:cover;border-radius:6px}
+.book-card h3{font-size:1rem;margin:10px 0 6px}
+.book-card p{margin:0;font-size:.9rem;color:var(--muted)}
+.book-card .meta{font-size:.85rem;color:var(--muted);margin-bottom:8px}
+.card-actions{display:flex;gap:8px;margin-top:8px}
+.delete-btn{padding:6px 10px;border-radius:8px;border:none;background:#ef4444;color:#fff;cursor:pointer}
+@media (max-width:780px){.admin-grid{grid-template-columns:1fr;}
+.center{height:auto;margin-top:40px;padding-bottom:40px}}
